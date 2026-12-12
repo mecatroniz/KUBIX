@@ -6,7 +6,7 @@ module i2c_master_core (
 
     // Interfaz de control y registros
     input  wire        cmd_strobe,   // Pulso de 1 ciclo al escribir en CTRL
-    input  wire [5:0]  cmd_bits,     // [0]:START, [1]:STOP, [2]:WRITE, [3]:READ, [4]:RW, [5]:SW_RST
+    input  wire [5:0]  cmd_bits,     // [0]:START, [1]:STOkkP, [2]:WRITE, [3]:READ, [4]:RW, [5]:SW_RST
     input  wire [6:0]  slave_addr,   // Dirección de 7 bits del esclavo
     input  wire [7:0]  tx_data,      // Byte a transmitir
     input  wire [15:0] prescaler,    // Divisor (62 -> ~100 kHz @ 25 MHz)
